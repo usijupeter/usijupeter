@@ -1,15 +1,13 @@
 # Peter Ijai Usiju
 
-Full-stack software engineer and Computer Science graduate based in Abuja, Nigeria. I work with React, Next.js, JavaScript and TypeScript on the frontend, and Go, Node.js, Express, Python, PostgreSQL and MongoDB on the backend. I also work with React Native and Expo for mobile development. I am open to fully remote software contracts.
+Full-stack and mobile software engineer based in Abuja, Nigeria. Computer Science graduate, open to fully remote contracts. I work with React, Next.js, TypeScript, Node.js, Express, NestJS, PostgreSQL, React Native and Expo. My broader toolkit includes Go, Python, MongoDB and system design.
 
-[Portfolio](https://usijupeter.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/usiju-peter-115052235/)
+[Portfolio](https://usijupeter.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/usiju-peter-115052235/) | [Personal GitHub](https://github.com/Usiju-Peter)
 
-## Selected work
+## Selected engineering work
 
-- [Personal portfolio](https://github.com/usijupeter/usiju-peter-portfolio) - Source for my Vite and TypeScript portfolio with prerendered case studies and Playwright tests.
-
-- [MyKaab](https://usijupeter.vercel.app/work/mykaab) - Mobility website I helped design at Triax Technologies. I also worked on the rider app using React Native and Expo.
-- [UbbCakes](https://usijupeter.vercel.app/work/ubbcakes) - Bakery website with a custom cake-ordering flow.
-- [4:44 Premium Solutions](https://usijupeter.vercel.app/work/444-premium) - Website showcasing interior design and property services.
-- [ESGGEI](https://www.esggei.org.ng/) - Nonprofit site built with React and TypeScript. The [merged 10-route redesign](https://github.com/Usiju-Peter/ESGGEI2026/pull/7) is recorded under my other GitHub account.
-
+- **School platform at Triax Technologies.** Authored five merged changes across a React, Node.js, Express and PostgreSQL application. My work included two-way offline sync, resumable downloads, automated tests, accessibility fixes and release readiness.
+- **MyKaab at Triax Technologies.** Worked on the rider mobile app with React Native, Expo and TypeScript and helped design the mobility website. [Public website case study](https://usijupeter.vercel.app/work/mykaab)
+- **Community management platform.** Contributed web and API changes for room booking, custom forms and training courses using Next.js, NestJS and Prisma.
+- **Personal portfolio.** Added browser tests, axe accessibility checks and GitHub Actions CI. [Public testing PR](https://github.com/usijupeter/usiju-peter-portfolio/pull/2)
+- **ESGGEI nonprofit site.** Redesigned 10 prerendered routes with React and TypeScript. [Public redesign PR](https://github.com/Usiju-Peter/ESGGEI2026/pull/7)
