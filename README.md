@@ -6,6 +6,8 @@ Full-stack and mobile software engineer based in Abuja, Nigeria. B.Sc. Computer 
 
 ## Public code and live builds
 
+Replayd, Campaign Finder, Going Out With Oge and my portfolio are personal projects.
+
 | Project | My contribution | Evidence |
 | --- | --- | --- |
 | ESGGEI nonprofit site | Redesigned 10 prerendered routes with React and TypeScript and improved responsive layouts. | [Source fork](https://github.com/usijupeter/ESGGEI2026) · [Merged redesign PR](https://github.com/Usiju-Peter/ESGGEI2026/pull/7) · [Live site](https://www.esggei.org.ng/) |
@@ -19,6 +21,9 @@ Full-stack and mobile software engineer based in Abuja, Nigeria. B.Sc. Computer 
 - **School platform at Triax Technologies.** Authored 5 merged changes in a React, Node.js, Express and PostgreSQL application. Implemented two-way offline sync and resumable downloads, added automated tests, and contributed deployment health checks and structured logs.
 - **MyKaab at Triax Technologies.** Worked on the rider app with React Native, Expo and TypeScript and helped design the mobility website. [Public case study](https://usijupeter.vercel.app/work/mykaab)
 - **Community management platform.** Contributed 3 web and API features for room booking, custom forms and training courses using Next.js, NestJS and Prisma.
-- **Fabriki.** Built and tested a TypeScript pattern engine that renders 8 traditional textile pattern packs as SVG.
+
+## Personal prototype
+
+- **Fabriki (personal project).** Built and tested a TypeScript pattern engine that renders 8 traditional textile pattern packs as SVG.
 
 I work across design, implementation, testing and release. My broader toolkit includes Go, Python, MongoDB and system design.
