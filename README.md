@@ -1,6 +1,6 @@
 # Peter Ijai Usiju
 
-Frontend developer and Computer Science graduate based in Abuja, Nigeria. I work with React, Next.js, JavaScript and TypeScript and am open to fully remote web development contracts.
+Full-stack software engineer and Computer Science graduate based in Abuja, Nigeria. I work with React, Next.js, JavaScript and TypeScript on the frontend, and Go, Node.js, Express, Python, PostgreSQL and MongoDB on the backend. I am open to fully remote software contracts.
 
 [Portfolio](https://usijupeter.vercel.app/) | [LinkedIn](https://www.linkedin.com/in/usiju-peter-115052235/)
 
