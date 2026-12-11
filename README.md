@@ -22,8 +22,11 @@ Replayd, Campaign Finder, Going Out With Oge and my portfolio are personal proje
 - **MyKaab at Triax Technologies.** Worked on the rider app with React Native, Expo and TypeScript and helped design the mobility website. [Public case study](https://usijupeter.vercel.app/work/mykaab)
 - **Community management platform.** Contributed 3 web and API features for room booking, custom forms and training courses using Next.js, NestJS and Prisma.
 
-## Personal prototype
+## Additional personal projects
 
 - **Fabriki (personal project).** Built and tested a TypeScript pattern engine that renders 8 traditional textile pattern packs as SVG.
+- **AURELIA.** Prototyped a real-estate agency site with Next.js and TypeScript.
+- **Solfa Train.** Built a singing-practice web app with microphone-based note feedback, an echo mode and a guided beginner flow.
+- **Ogechi Portfolio.** Built and refined a Next.js portfolio with responsive layouts and a rotating heading.
 
 I work across design, implementation, testing and release. My broader toolkit includes Go, Python, MongoDB and system design.
